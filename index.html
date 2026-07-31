@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Trash Bin Monitoring System</title>
+
+    <link rel="stylesheet" href="smartTrashBin.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logoSection">
+
+            <img src="meneses.jpg" class="logo">
+
+            <div>
+
+                <h1>SMART TRASH BIN</h1>
+
+                <p>Monitoring System</p>
+
+            </div>
+
+        </div>
+
+        <div class="statusSection">
+
+            <div class="statusCard">
+
+                <h3>Camera</h3>
+
+                <span id="cameraStatus">ONLINE</span>
+
+            </div>
+
+            <div class="statusCard">
+
+                <h3>Battery</h3>
+
+                <span id="battery">100%</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= BIN LEVEL ================= -->
+
+    <section class="cards">
+
+        <div class="card">
+
+            <h2>Biodegradable</h2>
+
+            <div class="progress">
+
+                <div id="bioBar" class="bar"></div>
+
+            </div>
+
+            <h3 id="bioLevel">0%</h3>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Non-Biodegradable</h2>
+
+            <div class="progress">
+
+                <div id="nonBioBar" class="bar"></div>
+
+            </div>
+
+            <h3 id="nonBioLevel">0%</h3>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Metal</h2>
+
+            <div class="progress">
+
+                <div id="metalBar" class="bar"></div>
+
+            </div>
+
+            <h3 id="metalLevel">0%</h3>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SENSOR DATA ================= -->
+
+    <section class="sensorGrid">
+
+        <div class="sensorCard">
+
+            <h3>Detected Waste</h3>
+
+            <h1 id="wasteType">NONE</h1>
+
+        </div>
+
+        <div class="sensorCard">
+
+            <h3>Weight</h3>
+
+            <h1 id="weight">0 g</h1>
+
+        </div>
+
+        <div class="sensorCard">
+
+            <h3>Moisture</h3>
+
+            <h1 id="moisture">0</h1>
+
+        </div>
+
+        <div class="sensorCard">
+
+            <h3>Metal Sensor</h3>
+
+            <h1 id="metalDetected">NO</h1>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SYSTEM STATUS ================= -->
+
+    <section class="systemCard">
+
+        <h2>System Status</h2>
+
+        <p>
+
+            Last Update:
+            <span id="lastUpdate">Waiting...</span>
+
+        </p>
+
+    </section>
+
+</div>
+
+<!-- Firebase -->
+<script type="module" src="firebaseconfig.js"></script>
+
+<!-- Dashboard Logic -->
+<script src="smart_Trashbin.js"></script>
+
+<!-- Notification -->
+
+<div id="notification" class="notification">
+
+    <span id="notificationText">
+
+        Notification
+
+    </span>
+
+</div>
+    
+</body>
+</html>
